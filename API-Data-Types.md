@@ -3,7 +3,7 @@
 {
   email: string,
   password: string,
-admin: boolean
+  admin: boolean
 
 }
 ```
