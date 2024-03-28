@@ -1,7 +1,9 @@
-### CredentialsDto
+### UserRequestDto
 ``` javascript
 {
-  username: string,
-  password: string
+  email: string,
+  password: string,
+admin: boolean
+
 }
 ```
