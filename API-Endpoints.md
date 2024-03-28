@@ -26,3 +26,12 @@ Returns all rounds created by an admin user.
 ``` javascript
 ['RoundResponseDto']
 ```
+
+### `GET /user/{userId}/teams`
+Returns all teams a user belongs to.
+
+#### Response
+``` javascript
+['TeamResponseDto']
+```
+
